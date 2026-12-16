@@ -1,0 +1,40 @@
+# Local credentials and secrets, at every level
+**/secrets/
+*.local.md
+.env*
+**/.env*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+**/known_hosts*
+**/credentials*
+
+# Host, editor, and build caches
+.DS_Store
+Thumbs.db
+.obsidian/
+.claude/settings.local.json
+.agents/.cache/
+.opencode/node_modules/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+/build/
+*.log
+*.zip
+
+# Ignored drop folder for existing samples, checklists, codebases, and projects (README stays tracked)
+/existing/*
+!/existing/README.md
+
+# Ignored heavy binaries inside the built Instance Kit (manifest.json and README stay tracked)
+/deliverables/instance-kit/assets/binaries/*
+!/deliverables/instance-kit/assets/binaries/README.md
