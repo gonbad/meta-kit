@@ -1,5 +1,7 @@
 # Meta-Kit
 
+> **Status: deprecated** — Superseded by **[Kit](https://github.com/gonbad/kit)** (guided full workspace) and **[Light Kit](https://github.com/gonbad/light-kit)** (minimal workspace). This repository is preserved for existing projects and reference.
+
 Kit version: 1.0.0
 
 **Meta-Kit** (`متاکیت`) is a pure-Markdown, 7-command workspace template for designing, building, verifying, spawning instances from, and continuously evolving one repeatable hybrid **Instance Kit (`کیت مصداق`)** for any recurring multi-instance workflow — whether starting from scratch or from existing sample input/output pairs, checklists, or codebases.
